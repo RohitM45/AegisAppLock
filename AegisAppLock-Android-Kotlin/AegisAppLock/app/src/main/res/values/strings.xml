@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aegis AppLock</string>
+    <string name="accessibility_service_label">Aegis App Interception Engine</string>
+    <string name="accessibility_service_description">Detects when a protected app opens to display the local lock screen immediately. Zero screen content is ever read or stored.</string>
+    <string name="device_admin_label">Aegis Anti-Tamper Protection</string>
+    <string name="device_admin_description">Prevents unauthorized uninstallation of Aegis AppLock without authenticating first.</string>
+</resources>

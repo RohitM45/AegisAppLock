@@ -1,0 +1,4 @@
+-keepattributes Signature
+-keep class com.aegis.applock.data.local.** { *; }
+-keep class com.aegis.applock.domain.model.** { *; }
+-dontwarn javax.crypto.**
